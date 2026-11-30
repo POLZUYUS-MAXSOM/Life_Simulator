@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LifeSimulator/LifeSimulator.vcxproj" Id="6daec6cd-638c-4931-aba8-11aa32f334c5" />
+</Solution>
