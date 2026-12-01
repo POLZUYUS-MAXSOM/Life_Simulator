@@ -54,7 +54,7 @@ char game(std::string & imya, std::string& gorod, float& kapital) {
 			shop(kapital, 1, holodilnik);
 		}
 		else if (*cmdin == "!help") {
-			printf("Команды:\n!shop; !cook; !exit\n");
+			printf("Команды:\n!shop; !cook; !exit; !eat; !work\n");
 			delete cmdin;
 			system("pause");
 		}
@@ -69,7 +69,7 @@ char game(std::string & imya, std::string& gorod, float& kapital) {
 			if (holodilnik.empty())
 			{
 				printf("Пусто!");
-				break;
+				goto end_eat;
 			}
 			if (holodilnik['A'])
 			{

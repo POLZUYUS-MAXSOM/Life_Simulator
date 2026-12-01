@@ -10,7 +10,7 @@ inline void shop(float& kapital, int level, std::map<char,int>& PB) {
 		system("cls");
 		SetConsoleOutputCP(1251);
 		SetConsoleCP(1251);
-		printf(" ƒобро пожаловать в магазин!\n здесь ты найдЄшь важные продукты и другое! \n чтобы посмотреть продукцию напиши !production\n");
+		printf(" ƒобро пожаловать в магазин!\n здесь ты найдЄшь важные продукты и другое! \n чтобы посмотреть продукцию напиши !production выйти !exit\n");
 		std::string* cmdin = new std::string;
 		std::cin >> *cmdin;
 		if (*cmdin == "!production")
